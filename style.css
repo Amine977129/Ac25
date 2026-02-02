@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.contenidor {
+    margin-top: 15px;
+}
+
+.caixa {
+    display: inline-block;
+    width: 120px;
+    padding: 10px;
+    margin: 5px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.vermell { background-color: red; }
+.blau { background-color: blue; }
+.verd { background-color: green; }
+.taronja { background-color: orange; }
+.groc { background-color: gold; color: black; }
+.lila { background-color: purple; }
